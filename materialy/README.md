@@ -1,0 +1,37 @@
+# Jak korzystać z katalogów i sprawdzić fabrykę
+
+Importer może przez lata zbierać nazwiska, uczyć się lokalnego rynku i sprawdzać, kto rzeczywiście wysyła uzgodniony towar. Katalog skraca poszukiwanie kandydatów. Najcenniejsza część własnej bazy powstaje później, gdy zachowasz wynik analizy próbki, potwierdzisz właściciela rachunku i porównasz pierwszą dostawę z zamówieniem.
+
+| Materiał | Co dostajesz | Jak go użyć |
+|---|---|---|
+| [Katalog 1 – firmy i strony](zrodlowe/katalog-1.pdf) | 102 pozycje, 15 stron, data katalogu 24.10.2026 | Zacznij od nazwy i numeru. Na s. 14–15 są uwagi o identyfikacji i domenach. |
+| [Katalog 2 – baza kontaktów](zrodlowe/katalog-2.pdf) | 103 pozycje, 4 strony, data katalogu 09.11.2026. Autor wskazuje 71 pozycji z e-mailem. | Sprawdź kraj i kolumnę źródła. Siedziba, lokalizacja fabryki i pochodzenie celne to trzy różne informacje. |
+| [Indeks umożliwiający filtrowanie](indeks-firm.csv) | Wszystkie 205 pozycji źródłowych, numer katalogu, pozycja i strona | Importuj z kodowaniem UTF-8 i separatorem przecinka. Nazwy występujące w obu źródłach pozostają widoczne w obu miejscach. Puste pole kraju oznacza brak jednolitej kolumny w katalogu 1. |
+| [Karta kwalifikacji dostawcy](karta-dostawcy.pdf) | Dane rejestrowe, umowa, płatność, dowody i decyzja o zatwierdzeniu | Załóż osobną kartę na każdą spółkę i zlecenie. |
+| [Karta audytu fabryki](karta-audytu-fabryki.pdf) | Audyt wytwórcy i kontrola partii przed wysyłką | Wypełnij wraz z inspektorem. Wpisz numery próbek, raportu, partii i plomb. |
+| [Zrzut strony Air Sea Worldwide](zrodlowe/air-sea-worldwide.jpg) | Przykład identyfikacji spedytora | Porównaj ofertę z kontaktem znalezionym niezależnie w zakładce sieci oddziałów. [Strona firmy](https://www.airseaworldwide.com/index.php/en) |
+
+Firmy w zestawieniach pochodzą głównie z branży chemicznej. Wśród wpisów są także pośrednicy i podmioty spoza Chin. Przykładowo katalog 1 na s. 6–7 wymienia firmy z Tajwanu, Japonii i Korei Południowej, a katalog 2 pod poz. 103 zawiera polską spółkę. Obecność w katalogu ani powtórzenie nazwy w dwóch profilach branżowych nie potwierdzają zdolności produkcyjnej, aktualnego kontaktu czy dopuszczalności konkretnego produktu do obrotu w Polsce. Przeznaczeniem przewodnika jest legalna sprzedaż. Wypełnione karty, rachunki bankowe, dokumenty handlowe, dane osób kontaktowych i wyniki audytu zachowaj we własnej dokumentacji.
+
+## Trzy przykłady czytania wpisu
+
+| Wpis źródłowy | Co można ustalić na tym etapie | Następna czynność |
+|---|---|---|
+| Colorcom Ltd., katalog 1, poz. 24, s. 3 | Strona firmy opisuje jej związek z grupą. Katalog marki COLORKEM wymienia „Light Calcium Carbonate” CAS 471-34-1 obok odmian ciężkiej i nano o tym samym CAS. | Do pilotażu 200 kg zapytaj o **syntetyczny, strącany węglan wapnia** do zastosowania technicznego, parametry ziarnistości, powłokę, nazwę i adres zakładu, identyfikację partii i tożsamość wystawcy faktury. Koszt, minimalna partia i zdolność dostawy wymagają pisemnej oferty. [Opis firmy](https://www.colorcomholding.com/) · [Katalog marki](https://www.colorkem.com/products/page/195/) |
+| Hangzhou ZeErRui Chemical Co., Ltd., katalog 1, poz. 8 i katalog 2, poz. 5 | Nazwa się powtarza. W drugim wykazie źródłem kontaktu jest profil na portalu branżowym. | Poproś o nazwę rejestrową po chińsku i numer rejestracyjny. Połącz rekordy w swoim CRM dopiero po uzgodnieniu tożsamości. Dostępność PCC jest niewiadomą. |
+| Pozycja 82 w katalogu 2 | Nazwa jest niepełna. Sam dopisek „Chiny” nie identyfikuje strony kontraktu. | Odłóż wpis do wyjaśnienia. Jeżeli otrzymasz nowe dane, porównaj je z rejestrem i zapisz dowód powiązania z pierwotną ofertą. |
+
+## Pierwsze 45 minut kwalifikacji
+
+1. **Rozdziel podmioty.** Zażądaj pełnej nazwy prawnej w miejscowym języku, identyfikatora, adresu rejestrowego i zakładu, nazw eksportera, wystawcy faktury i odbiorcy przelewu. Dla Chin kontynentalnych porównaj licencję z wpisem w GSXT po chińskiej nazwie lub USCC. Dla spółki hongkońskiej wybierz Companies Registry i wyszukaj po nazwie lub BRN. Zapisz datę, status, numer i zrzut dla tej konkretnej spółki. Gdy wyszukiwarka jest niedostępna z Polski, zleć odpis niezależnemu lokalnemu weryfikatorowi. [GSXT](https://www.gsxt.gov.cn/) · [Hong Kong Companies Registry](https://www.cr.gov.hk/en/electronic/e-servicesportal/e-search.htm) · [EU SME Centre – Knowing Your Partners in China](https://www.eusmecentre.org.cn/sites/default/files/attach/Knowing%20Your%20Partners%20in%20China%20May%202018_0.pdf)
+2. **Oceń rolę sprzedawcy.** Producent wskazuje konkretny zakład i daną linię. Pośrednik może zapewniać wartościową konsolidację, mniejsze partie lub eksport. Poproś o upoważnienie, możliwość identyfikacji zakładu, identyfikowalność partii i wskazanie strony odpowiadającej za reklamację. Certyfikat innej spółki albo spod innego adresu wymaga udokumentowanego powiązania.
+3. **Połącz próbkę z kontraktem.** Zanim zlecisz badania, ustal metodę, parametry krytyczne, tolerancję i sposób pobrania. Dla PCC poproś o wynik zawartości CaCO₃ z podstawą oznaczenia, wilgotność, rozkład wielkości cząstek, opis powierzchni oraz próbę w docelowej aplikacji. Zachowaj próbkę odniesienia i poproś o wynik CoA dla partii wysyłkowej. Jeden pozytywny wynik dotyczy badanej próbki.
+4. **Sprawdź płatność poza wątkiem rozmowy.** Porównaj proformę z umową i wpisem spółki. Zweryfikuj dane rachunku przez wcześniej ustalony kanał z osobą uprawnioną. Rachunek spółki powiązanej wymaga udokumentowanego wyjaśnienia i oceny banku lub doradcy. Pilna zmiana rachunku, domeny albo instrukcji płatniczej wstrzymuje przelew do wyjaśnienia. Obietnica ponownej wysyłki do czasu sprawdzenia pozostaje deklaracją sprzedawcy. [BGK – oszustwa fakturowe](https://www.bgk.pl/dla-klienta/strefa-wiedzy-bgk/artykul/cyberbezpieczenstwo-w-relacjach-z-kontrahentami-jak-nie-dac-sie-oszukac-na-falszywa-fakture/) · [IC3 – Business Email Compromise](https://www.ic3.gov/CrimeInfo/BEC)
+5. **Zapisz decyzję.** W karcie wybierz „do wyjaśnienia”, „dopuszczam wyłącznie próbkę”, „dopuszczam partię o określonej wartości” albo „rezygnuję”. Podaj limit, termin i osobę zatwierdzającą. Nowy rachunek, zakład, receptura lub produkt otwierają odpowiednią część kwalifikacji ponownie. Zweryfikuj listy sankcyjne i ograniczenia towarowe przed zaciągnięciem zobowiązania i przed wysyłką. [Polska lista sankcyjna](https://www.gov.pl/web/mswia/lista-osob-i-podmiotow-objetych-sankcjami) · [EU Sanctions Map](https://www.sanctionsmap.eu/)
+
+### Wiadomość do pierwszego kandydata
+
+> **Subject: Technical precipitated calcium carbonate – qualification of sample and 200 kg pilot lot**  
+> We are evaluating uncoated, non-nano precipitated calcium carbonate (CAS 471-34-1) for an industrial application in Poland. Please confirm whether your grade meets this description and provide particle-size data, test methods, typical TDS, the applicable safety information and a recent batch CoA. Please identify the legal seller, manufacturer, manufacturing site, exporter and payment beneficiary. Please quote the sample and 200 kg separately, stating MOQ, packaging, lead time, named place and Incoterms® 2020 rule. Can an inspector take a representative sample from the lot reserved for our order? Please identify the person authorised to agree any quality or payment changes.
+
+Zapisz odpowiedź w oryginalnym wątku, przypisz numer dowodu, a załączniki weryfikuj u ich wystawcy. Pytanie przykładowe nie zawiera zamówienia ani dyspozycji płatniczej.
