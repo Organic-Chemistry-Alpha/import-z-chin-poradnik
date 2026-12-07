@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koszt pierwszego importu · Chiny → Polska</title>
+<style>
+:root{color-scheme:light;--navy:#092f43;--paper:#f5f4ed;--ink:#172e37;--line:#c3cece;--teal:#165e69}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{width:min(70rem,100%);margin:auto;padding:2.4rem clamp(1rem,4vw,3rem) 4rem}h1,h2,p{margin:0 0 .75rem}h1,h2{color:var(--navy);line-height:1.15}h1{font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-.045em}h2{font-size:1.4rem;letter-spacing:-.025em}header{border-top:.35rem solid var(--teal);padding-top:1.4rem;margin-bottom:1.4rem}header p{max-width:54rem}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:start;gap:1.2rem}section,aside{background:white;border:1px solid var(--line);border-radius:.5rem;padding:clamp(1rem,2.5vw,1.8rem)}
+aside{background:var(--navy);color:#e1edef}aside h2{color:white}form{display:grid;gap:1rem}.field{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(6rem,.8fr);gap:1rem;align-items:center}
+label{font-weight:620}.tip{font-size:.875rem;display:block;color:#405761;font-weight:400}.unit{font-weight:500;white-space:nowrap}input,select,button{font:inherit;border:1px solid #879ba0;border-radius:.28rem;background:white;color:var(--ink);padding:.56rem .7rem}input,select{width:100%;min-width:0}input{font-variant-numeric:tabular-nums}input[aria-invalid=true]{border:2px solid #a52727}
+select{margin-top:.35rem}button{cursor:pointer;background:#edf5f2;color:#14434b;font-weight:600}button:hover{background:#d6e8e4}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #cc7a22;outline-offset:2px}
+.buttons{display:flex;flex-wrap:wrap;gap:.45rem}.readout{padding:.75rem 0;border-top:1px solid #41626e}.readout span{display:block;color:#c4dbdf}.readout output{display:block;font-variant-numeric:tabular-nums;font-weight:700;font-size:clamp(1.7rem,3vw,2.55rem);color:white;line-height:1.15}.readout:first-of-type output{color:#ffd39e}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin-top:.7rem}caption{text-align:left;font-weight:650;margin-bottom:.3rem}th,td{text-align:left;padding:.45rem 0;border-bottom:1px solid #41626e}th{font-weight:450}td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:.5rem}
+details{margin-top:1.1rem;background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:1rem 1.2rem}summary{cursor:pointer;font-weight:650}details p,details ul{margin:.65rem 0 0}li{margin:.35rem 0}a{color:var(--teal)}#error{font-weight:650;color:#ffdb9e;margin-bottom:.6rem}#error:empty{display:none}
+@media(max-width:48rem){.grid{grid-template-columns:1fr}}@media(max-width:28rem){.field{grid-template-columns:minmax(0,1fr) 6.5rem;gap:.5rem}main{padding-top:1rem}}
+@media print{body{background:white}main{padding:.3rem}.grid{grid-template-columns:1fr 1fr}.buttons{display:none}aside,aside h2,.readout output,.readout span,.readout:first-of-type output{background:white;color:black}details{break-inside:avoid}a{color:inherit}}
+</style></head>
+<body><main>
+<header><h1>Koszt pierwszego importu</h1><p>Odprawa w Polsce, jedna pozycja towarowa. Wpisz pozycje z oferty dostawcy i spedytora, a zobaczysz koszt partii, wydatek gotówkowy i koszt kilograma przeznaczonego do sprzedaży.</p></header>
+<noscript><p>Do przeliczania włącz JavaScript w przeglądarce. Kalkulator działa lokalnie i nie wymaga internetu.</p></noscript>
+<div class="grid">
+<section><h2>Dane partii</h2>
+<form id="inputs" novalidate>
+<div class="field"><label for="goods">Towar <span class="unit">(EUR)</span></label><input id="goods" inputmode="decimal" value="1000"></div>
+<div class="field"><label for="toEU">Koszty do granicy celnej UE <span class="unit">(EUR)</span><span class="tip">Dolicz m.in. transport i ubezpieczenie w części nieuwzględnionej w cenie towaru.</span></label><input id="toEU" inputmode="decimal" value="200"></div>
+<div class="field"><label for="afterEU">Koszty od granicy do miejsca przeznaczenia <span class="unit">(EUR)</span><span class="tip">Wpisz koszty wchodzące do podstawy VAT importowego, ujęte poza wartością celną.</span></label><input id="afterEU" inputmode="decimal" value="90"></div>
+<div class="field"><label for="rate">Kurs celny <span class="unit">(PLN/EUR)</span></label><input id="rate" inputmode="decimal" value="4"></div>
+<div class="field"><label for="duty">Cło od wartości celnej <span class="unit">(%)</span><span class="tip">5% to liczba ćwiczeniowa. Odczytaj stawkę dla własnego towaru i daty.</span></label><input id="duty" inputmode="decimal" value="5"></div>
+<div class="field"><label for="extra">Dodatkowe należności importowe <span class="unit">(PLN)</span><span class="tip">Wpisz kwotę ustaloną dla danej odprawy, np. cła antydumpingowego wchodzącego do podstawy VAT.</span></label><input id="extra" inputmode="decimal" value="0"></div>
+<div class="field"><label for="vat">VAT przy imporcie <span class="unit">(%)</span></label><input id="vat" inputmode="decimal" value="23"></div>
+<div class="field"><label for="local">Koszty krajowe netto po dostawie <span class="unit">(PLN)</span><span class="tip">Przykładowo kontrola jakości i opakowania. W tym modelu faktura krajowa ze stawką 23%.</span></label><input id="local" inputmode="decimal" value="600"></div>
+<div class="field"><label for="mass">Masa do sprzedaży <span class="unit">(kg)</span><span class="tip">Odejmij próbki, straty i odrzucony towar.</span></label><input id="mass" inputmode="decimal" value="200"></div>
+<div><label for="deduct">Prawo do odliczenia VAT</label><select id="deduct"><option value="full">Pełne odliczenie VAT od importu i faktur krajowych</option><option value="none">Brak prawa do odliczenia VAT</option></select></div>
+<div class="buttons"><button type="button" id="loss">Przelicz dla 196 kg</button><button type="reset">Przywróć przykład</button></div>
+</form></section>
+<aside aria-labelledby="results"><h2 id="results">Koszt i gotówka</h2>
+<div id="error" role="status"></div>
+<div class="readout"><span>Koszt ekonomiczny partii</span><output id="cost">—</output></div>
+<div class="readout"><span>Łączny wydatek przed odliczeniem VAT</span><output id="cash">—</output></div>
+<div class="readout"><span>Koszt na kilogram do sprzedaży</span><output id="unit">—</output></div>
+<table><caption>Rozliczenie w PLN</caption><tbody>
+<tr><th scope="row">Wartość celna</th><td id="customs">—</td></tr>
+<tr><th scope="row">Cło podstawowe</th><td id="ordinaryDuty">—</td></tr>
+<tr><th scope="row">Dodatkowe należności</th><td id="extraDue">—</td></tr>
+<tr><th scope="row">Podstawa VAT importowego</th><td id="vatBase">—</td></tr>
+<tr><th scope="row">VAT przy imporcie</th><td id="borderVat">—</td></tr>
+<tr><th scope="row">VAT z faktur po dostawie</th><td id="invoiceVat">—</td></tr>
+<tr><th scope="row">Łączny VAT do odliczenia</th><td id="recoverable">—</td></tr>
+</tbody></table>
+</aside></div>
+<details open><summary>Jak odczytać wynik</summary>
+<p>Kwota gotówkowa obejmuje zapłatę za towar, logistykę, należności przy odprawie i krajowe wydatki brutto. Model zakłada zapłatę VAT przy imporcie. Odjęcie podatku, który możesz w pełni odliczyć, daje koszt ekonomiczny. Przy braku prawa do odliczenia wydatek i koszt są równe. Model pokazuje sumę za całą partię. Daty poszczególnych płatności i rozliczenia VAT wpływają na potrzebny kapitał obrotowy.</p>
+<p>W przykładzie 6 000 zł ÷ 200 kg = 30 zł/kg. Jeżeli 4 kg wykorzystasz na próbki lub utracisz, 6 000 zł ÷ 196 kg = 30,61 zł/kg. Aby oszacować cenę sprzedaży, dolicz koszty sprzedaży, finansowania i obsługi firmy oraz planowaną marżę.</p></details>
+<details><summary>Założenia i granice modelu</summary>
+<ul>
+<li>Przykład zakłada import do Polski spoza UE, jeden kurs, zwykłe cło procentowe, brak akcyzy i brak środków ochrony handlu. Ręczne pole należności przyjmie wcześniej ustaloną kwotę. O jej zastosowaniu rozstrzygają m.in. klasyfikacja, pochodzenie, producent, data i aktualne środki taryfowe. Kalkulator nie ustala klasyfikacji ani stawki.</li>
+<li>Model przyjmuje, że cena fakturowa i wydzielone dodatki prawidłowo budują wartość celną. Sprawdź z agencją m.in. prowizje, opakowania, ubezpieczenie, opłaty licencyjne i bezpłatnie dostarczone elementy. W kwotach wpisywanych do kalkulatora ujmij każdą pozycję tylko raz. Przy cenie CIF, CIP lub DAP sprawdź, które koszty zawiera już faktura.</li>
+<li>Do podstawy VAT zalicza się m.in. odpowiednie koszty do pierwszego miejsca przeznaczenia i przewozu do dalszego miejsca w UE, jeżeli jest znane w chwili powstania obowiązku podatkowego. Koszty w tym zakresie wpisz w polu od granicy do miejsca przeznaczenia, jeśli nie ująłeś ich już w wartości celnej.</li>
+<li>Kurs celny może różnić się od kursu płatności. Przykład pomija spread walutowy, finansowanie oraz szczególne procedury, w tym rozliczenie VAT importowego w deklaracji zgodnie z art. 33a. Koszty po dostawie przyjmują stawkę 23%. Model ma dwa warianty odliczenia (100% i 0%). Wartości są zaokrąglane do groszy jako szacunek budżetowy. Przy rozliczeniu podstawą są dokumenty odprawy i faktury.</li>
+</ul>
+<p>Do sprawdzenia według daty importu: <a href="https://ext-isztar4.mf.gov.pl/taryfa_celna/">ISZTAR4</a> i <a href="https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A32006L0112">dyrektywa VAT, art. 85–86</a>.</p></details>
+<details><summary>Jak pobrać i otworzyć offline</summary><p>Na GitHubie otwórz plik <strong>wzory/kalkulator-kosztow.html</strong> i wybierz ikonę pobierania pliku źródłowego („Download raw file”). Możesz też wybrać na stronie repozytorium <strong>Code → Download ZIP</strong>, rozpakować archiwum i otworzyć ten plik w przeglądarce. Pola i obliczenia działają bez połączenia z internetem. Łącza do źródeł wymagają połączenia. Wartości pozostają w otwartej karcie.</p></details>
+</main>
+<script>
+"use strict";
+const form = document.getElementById("inputs");
+const money = new Intl.NumberFormat("pl-PL",{style:"currency",currency:"PLN"});
+const resultIds = ["cost","cash","unit","customs","ordinaryDuty","extraDue","vatBase","borderVat","invoiceVat","recoverable"];
+const errors = document.getElementById("error");
+const round = value => Math.round((value + Number.EPSILON) * 100) / 100;
+function update(){
+  const values = {};
+  const problems = [];
+  for(const field of form.querySelectorAll("input")){
+    const raw = field.value.trim().replace(/[\s\u00a0\u202f]/g,"").replace(",",".");
+    const number = Number(raw);
+    const valid = /^(?:\d+(?:\.\d+)?|\.\d+)$/.test(raw) && Number.isFinite(number)
+      && (!["rate","mass"].includes(field.id) || number>0)
+      && (field.id!=="vat" || number<=100);
+    field.setAttribute("aria-invalid",String(!valid));
+    if(!valid) problems.push(field.labels[0].childNodes[0].textContent.trim());
+    values[field.id] = number;
+  }
+  if(problems.length){
+    errors.textContent="Sprawdź pola: "+problems.join(", ")+". Kurs i masa muszą być dodatnie. VAT mieści się w przedziale od 0 do 100%.";
+    resultIds.forEach(id=>document.getElementById(id).textContent="—");
+    return;
+  }
+  errors.textContent="";
+  const customs = round((values.goods+values.toEU)*values.rate);
+  const ordinaryDuty = round(customs*values.duty/100);
+  const extraDue = round(values.extra);
+  const vatBase = round(customs+ordinaryDuty+extraDue+values.afterEU*values.rate);
+  const borderVat = round(vatBase*values.vat/100);
+  const invoiceVat = round(values.local*.23);
+  const recoverable = document.getElementById("deduct").value==="full" ? round(borderVat+invoiceVat) : 0;
+  const cash = round(vatBase+borderVat+values.local+invoiceVat);
+  const cost = round(cash-recoverable);
+  const unit = cost/values.mass;
+  const amounts = {cost,cash,unit,customs,ordinaryDuty,extraDue,vatBase,borderVat,invoiceVat,recoverable};
+  if(Object.values(amounts).some(v=>!Number.isFinite(v) || Math.abs(v)>Number.MAX_SAFE_INTEGER/100)){
+    errors.textContent="Podane wartości przekraczają dokładność kalkulatora. Zmniejsz kwoty i sprawdź jednostki.";
+    resultIds.forEach(id=>document.getElementById(id).textContent="—");
+    return;
+  }
+  resultIds.forEach(id=>document.getElementById(id).textContent=money.format(amounts[id])+(id==="unit"?"/kg":""));
+}
+form.addEventListener("input",update);
+form.addEventListener("change",update);
+form.addEventListener("submit",event=>event.preventDefault());
+form.addEventListener("reset",()=>setTimeout(update,0));
+document.getElementById("loss").addEventListener("click",()=>{document.getElementById("mass").value="196";update();});
+update();
+</script></body></html>
