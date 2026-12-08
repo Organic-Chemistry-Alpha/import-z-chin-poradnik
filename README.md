@@ -1,3 +1,24 @@
+<p align="center">
+  <a href="https://organicchemistryalpha.com/"><img src="./organic-chemistry-alpha-banner.svg" width="1600" alt="Organic Chemistry Alpha — przejdź do witryny"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc"><img src="./ocamol-mainnet.webp" width="960" alt="Organic Chemistry Alpha Coin — emisja 600 000 000 OCAMOL na Solana Mainnet. Otwórz film."></a>
+</p>
+
+<details>
+<summary>Odtwórz film o emisji OCAMOL na Solana Mainnet (8 s)</summary>
+
+https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
+
+[Pobierz film MP4](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/raw/refs/heads/main/alphacoin-banner.mp4)
+
+</details>
+
+<p align="center">
+  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowana złota moneta OCAMOL z atomem"></a>
+</p>
+
 ![Pierwszy import z Chin do Polski. Statek w drodze na tle portu.](assets/import-chiny-polska.gif)
 
 # Pierwszy import z Chin do Polski
