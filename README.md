@@ -62,11 +62,12 @@ Aby przeliczyć własną przesyłkę, na stronie kalkulatora wybierz **Download 
 **Zakres wydania:** Polska, przywóz spoza UE, realia i stawki opisane na **8 grudnia 2026 r.** Każdy rozdział prowadzi do właściwych źródeł, m.in. KAS/PUESC, ZUS, ECHA, EUR-Lex i ICC. Przed rzeczywistą wysyłką ponownie sprawdź taryfę, środki dla danego pochodzenia i producenta, stan prawny oraz warunki przewoźnika. Pochodzenie załączników i sumy kontrolne znajdziesz [w opisie plików źródłowych](materialy/zrodlowe/README.md).
 
 
-## Katalogi OCA w PDF
 
-Otwórz lub pobierz katalog w wybranej wersji językowej:
+## 🌍 Interaktywne katalogi OCA w PDF
 
-- 🇵🇱 [Katalog OCA — polski](docs/catalogues/OCA-Katalog-PL.pdf)
-- 🇬🇧 [OCA Catalogue — English](docs/catalogues/OCA-Katalog-EN.pdf)
-- 🇩🇪 [OCA-Katalog — Deutsch](docs/catalogues/OCA-Katalog-DE.pdf)
-- 🇺🇦 [Каталог OCA — українська](docs/catalogues/OCA-Katalog-UK.pdf)
+Katalogi z aktywnymi hiperłączami do producentów i ofert produktowych.
+
+- 🇵🇱 [Katalog polski](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-PL.pdf)
+- 🇬🇧 [English catalogue](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-EN.pdf)
+- 🇩🇪 [Deutscher Katalog](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-DE.pdf)
+- 🇺🇦 [Український каталог](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-UK.pdf)
