@@ -60,3 +60,13 @@ W przykładzie strącanego węglanu wapnia koszt ekonomiczny 200 kg przy pełnym
 Aby przeliczyć własną przesyłkę, na stronie kalkulatora wybierz **Download raw file** i otwórz pobrany HTML w przeglądarce. Możesz również pobrać cały zbiór przez **Code → Download ZIP**. Kalkulator działa lokalnie. Puste karty PDF są przeznaczone do prywatnego wypełnienia; dokumenty kontrahentów i potwierdzenia bankowe przechowuj we własnej dokumentacji.
 
 **Zakres wydania:** Polska, przywóz spoza UE, realia i stawki opisane na **8 grudnia 2026 r.** Każdy rozdział prowadzi do właściwych źródeł, m.in. KAS/PUESC, ZUS, ECHA, EUR-Lex i ICC. Przed rzeczywistą wysyłką ponownie sprawdź taryfę, środki dla danego pochodzenia i producenta, stan prawny oraz warunki przewoźnika. Pochodzenie załączników i sumy kontrolne znajdziesz [w opisie plików źródłowych](materialy/zrodlowe/README.md).
+
+
+## Katalogi OCA w PDF
+
+Otwórz lub pobierz katalog w wybranej wersji językowej:
+
+- 🇵🇱 [Katalog OCA — polski](docs/catalogues/OCA-Katalog-PL.pdf)
+- 🇬🇧 [OCA Catalogue — English](docs/catalogues/OCA-Katalog-EN.pdf)
+- 🇩🇪 [OCA-Katalog — Deutsch](docs/catalogues/OCA-Katalog-DE.pdf)
+- 🇺🇦 [Каталог OCA — українська](docs/catalogues/OCA-Katalog-UK.pdf)
