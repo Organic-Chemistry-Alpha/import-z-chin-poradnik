@@ -71,3 +71,10 @@ Katalogi z aktywnymi hiperłączami do producentów i ofert produktowych.
 - 🇬🇧 [English catalogue](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-EN.pdf)
 - 🇩🇪 [Deutscher Katalog](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-DE.pdf)
 - 🇺🇦 [Український каталог](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-UK.pdf)
+
+## Licencje / Licenses
+
+Dokumentacja i autorskie teksty objaśniające w PDF wskazane w [LICENSE.txt](LICENSE.txt) są objęte CC BY 4.0. Wskazany własny kod wydawcy podlega MIT. Zakres obejmuje wyłącznie prawa wydawcy, z wyłączeniami dla katalogów, materiałów dostawców, cudzych treści, znaków i mediów opisanymi w tym pliku.
+
+The original documentation and explanatory PDF prose identified in [LICENSE.txt](LICENSE.txt) are licensed under CC BY 4.0. The identified original publisher code is licensed under MIT. The scope covers only rights the publisher can grant, with the stated exclusions for catalogs, supplier materials, third-party content, brands and media.
+

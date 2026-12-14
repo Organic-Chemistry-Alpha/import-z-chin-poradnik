@@ -1,0 +1,113 @@
+LICENCJE I ZAKRES / LICENSES AND SCOPE
+Data przyjęcia / Adoption date 2026-12-14
+
+Pierwszy import z Chin do Polski
+https://github.com/Organic-Chemistry-Alpha/import-z-chin-poradnik
+
+PL — zakres licencji
+
+Licencjodawca posługuje się nazwą Organic Chemistry Alpha. Każde udzielone
+pozwolenie obejmuje wyłącznie prawa, które wydawca posiada lub może udzielić.
+
+CC BY 4.0 (CC-BY-4.0) obejmuje własną prozę w README.md, docs/*.md,
+biznesplany/*.md, wzory/dokumenty-zapytania.md i plikach README.md pod materialy,
+a także własny tekst objaśniający w Poradnik-importera.pdf i autorskich
+formularzach PDF. W dokumentach mieszanych objęte są tylko własne wkłady tekstowe.
+
+Licencja pozwala udostępniać i opracowywać objęte treści, również komercyjnie,
+na jej standardowych warunkach. Przy udostępnianiu trzeba zachować wymagane
+oznaczenia, podać licencję i wskazać zmiany. Udzielone prawa są nieodwołalne
+przy przestrzeganiu warunków. Sugerowane oznaczenie źródła to Organic Chemistry
+Alpha, tytuł opracowania, adres repozytorium i CC BY 4.0 z odsyłaczem do licencji.
+
+MIT obejmuje własny HTML, CSS i JavaScript w wzory/kalkulator-kosztow.html
+oraz oryginalne przykłady kodu wydawcy. Pełny tekst MIT znajduje się poniżej.
+Zależności i kod innych autorów zachowują własne warunki.
+
+Wyłączone są katalogi i materiały dostawców, cudze publikacje i cytaty, logotypy,
+znaki towarowe, zdjęcia, zrzuty ekranu, filmy, animacje i inne materiały medialne,
+chyba że są odrębnie i wyraźnie licencjonowane. Dotyczy to także elementów
+osadzonych w innych dokumentach. W szczególności wyłączone są
+materialy/zrodlowe/katalog-1.pdf, materialy/zrodlowe/katalog-2.pdf, zrzut Air Sea
+Worldwide i cudze materiały dostawców w docs/catalogues/OCA-Katalog-*.pdf.
+Informacje o źródłach w materialy/zrodlowe/README.md pozostają obowiązujące.
+Indeks materialy/indeks-firm.csv nie otrzymuje przez te postanowienia ogólnej
+licencji na źródłowe bazy lub cudze dane. Fakty i publiczne adresy nie są
+przedstawiane jako wyłączna własność wydawcy.
+
+Włączenie materiału do repozytorium nie potwierdza praw do jego licencjonowania.
+Cena pobrania 0 zł nie rozszerza zakresu. Prawa wynikające z prawa i odrębnych
+licencji pozostają zachowane. Powyższy opis wskazuje objęte materiały i nie
+zmienia warunków CC ani MIT. Nie udziela pozwolenia na sugerowanie poparcia
+wydawcy lub wymienionych firm przez użycie ich marki.
+
+EN — license scope
+
+The licensor uses the publishing name Organic Chemistry Alpha. Each license
+grant covers only rights the publisher owns or is authorized to license.
+
+CC BY 4.0 (CC-BY-4.0) covers its original prose in the Markdown files listed
+above, Poradnik-importera.pdf and its original PDF forms. Only its own textual
+contributions in mixed documents are covered. The standard license permits
+sharing and adaptation, including commercial use, subject to its conditions.
+Retain required notices, identify the license and indicate modifications when
+sharing. The grant is irrevocable while its conditions are met. Suggested
+attribution is Organic Chemistry Alpha, the work title, the repository URL
+and CC BY 4.0 with its URL.
+
+MIT covers the publisher's original HTML, CSS and JavaScript in
+wzory/kalkulator-kosztow.html and its original code examples. The full MIT text
+appears below. Dependencies and third-party code retain their own terms.
+
+Supplier catalogs and materials, third-party excerpts, logos, trademarks,
+photographs, screenshots, videos, animations and other media are excluded
+unless separately and expressly licensed, including when embedded in other
+files. Specific exclusions are the two source catalogs, the Air Sea Worldwide
+screenshot and third-party supplier content in docs/catalogues/OCA-Katalog-*.pdf.
+The provenance notice at materialy/zrodlowe/README.md remains applicable.
+No general license to source databases or third-party data is granted through
+materialy/indeks-firm.csv. Facts and public addresses are not claimed as the
+publisher's exclusive property.
+
+Repository inclusion does not establish rights to license a work. A 0 zł price
+does not enlarge the scope. Separate licenses and rights under applicable law
+remain unaffected. This scope notice does not modify CC BY 4.0 or MIT. It grants
+no right to imply endorsement by the publisher or other companies through branding.
+
+OFICJALNE WARUNKI / OFFICIAL TERMS
+
+CC BY 4.0 — oficjalny adres / canonical license URL
+https://creativecommons.org/licenses/by/4.0/
+
+CC BY 4.0 — pełny tekst prawny PL / official Polish legal code
+https://creativecommons.org/licenses/by/4.0/legalcode.pl
+
+CC BY 4.0 — pełny tekst prawny EN / official English legal code
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+MIT — oficjalny tekst / official text
+https://opensource.org/license/mit
+
+FULL MIT LICENSE — FOR THE CODE IDENTIFIED ABOVE
+
+MIT License
+
+Copyright (c) 2026 Organic Chemistry Alpha
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
