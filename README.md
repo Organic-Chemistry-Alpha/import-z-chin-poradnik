@@ -27,6 +27,12 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
 
 **[Pobierz pełny poradnik w PDF](Poradnik-importera.pdf)** · **[Przejdź do 20 biznesplanów](biznesplany/README.md)** · **[Otwórz zestaw katalogów i formularzy](materialy/README.md)**
 
+## 18 branżowych poradników importera · 72 PDF
+
+Każdy poradnik omawia jeden produkt, od zapytania do dostawcy po decyzję o kolejnym zamówieniu. Na stronach 10 i 11 znajdują się klikalne witryny i oferty 20 pozycji z katalogu OCA dla danej branży.
+
+[Polski](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/import-guides/#pl) · [English](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/import-guides/#en) · [Deutsch](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/import-guides/#de) · [Українська](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/import-guides/#uk) · [Pliki PDF w repozytorium](./docs/import-guides/)
+
 ## Zacznij od decyzji, którą masz przed sobą
 
 | Chcę… | Otwórz |
